@@ -1,6 +1,6 @@
 # Automação de CRM na Milvus | Pipedrive e RD Station Marketing
 
-![Fluxo do Pipedrive ao RD Station via webhook, com exemplos de confirmação, reagendamento e reprospecção](fluxo.png)
+![Fluxo do Pipedrive ao RD Station via webhook, com exemplos de confirmação, reagendamento e reprospecção](crmp.png)
 
 Quando o time comercial agendava uma reunião no Pipedrive, como o Marketing poderia confirmar o encontro sem precisar consultar o CRM a cada agendamento?
 
