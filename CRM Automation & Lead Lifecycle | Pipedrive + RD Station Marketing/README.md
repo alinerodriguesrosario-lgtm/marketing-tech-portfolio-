@@ -1,5 +1,7 @@
 # Automação de CRM na Milvus | Pipedrive e RD Station Marketing
 
+![Fluxo do Pipedrive ao RD Station via webhook, com exemplos de confirmação, reagendamento e reprospecção](fluxo.png)
+
 Quando o time comercial agendava uma reunião no Pipedrive, como o Marketing poderia confirmar o encontro sem precisar consultar o CRM a cada agendamento?
 
 Desenhei e implementei um fluxo para que o RD Station Marketing recebesse as atualizações do time comercial. Comecei pelo agendamento de reuniões e depois ampliei a integração para acompanhar outros momentos da negociação.
@@ -24,9 +26,7 @@ Quando acompanhei a operação, as réguas de reagendamento já estavam ativas h
 
 ### Como o motivo da perda orientava a reprospecção
 
-Ao configurar o fluxo de venda perdida, incluí o motivo da perda registrado no Pipedrive entre as informações enviadas ao RD Station Marketing. Configurei a segmentação para que cada lead fosse direcionado ao grupo correspondente ao motivo informado pelo time comercial.
-
-Configurei cinco segmentos no RD Station Marketing com base nos motivos registrados pelo time comercial.
+Ao configurar o fluxo de venda perdida, incluí o motivo da perda registrado no Pipedrive entre as informações enviadas ao RD Station Marketing. No RD Station, cada lead era direcionado automaticamente a um dos cinco segmentos conforme o motivo informado.
 
 ```mermaid
 flowchart TD
@@ -75,5 +75,4 @@ Uma decisão importante foi separar o envio da proposta do registro de recebimen
 
 ## Escopo e evidências
 
-Este relato reconstrói o projeto a partir da minha experiência na implementação. O diagrama é ilustrativo. Como já não tenho acesso ao ambiente original, não apresento configurações internas, dados de clientes ou métricas de produção. O envio da confirmação foi testado. As réguas de reagendamento estavam ativas, e a régua de reprospecção foi criada. Não tenho dados para confirmar o volume de disparos ou quantas oportunidades foram recuperadas.
-
+Este relato reconstrói o projeto a partir da minha experiência na implementação. Os diagramas são ilustrativos. Como já não tenho acesso ao ambiente original, não apresento configurações internas, dados de clientes ou métricas de produção. O envio da confirmação foi testado. As réguas de reagendamento estavam ativas, e a régua de reprospecção foi criada. Não tenho dados para confirmar o volume de disparos ou quantas oportunidades foram recuperadas.
